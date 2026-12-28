@@ -14,8 +14,8 @@ dividir despesas, organizar o dia e fechar o ano do MEI. Todos usam a mesma cont
 | [Acervo Lab](https://acervo.fahledu.com.br) | Caderno digital para quem escreve: cards de texto livre em pastas, com anexos | No ar |
 | [finapp](https://finapp.fahledu.com.br) | Finanças pessoais: lançamentos, importação de extrato e orçamento por categoria | No ar |
 | [Fit](https://fit.fahledu.com.br) | Treinador de bolso para os desafios de flexões, elevações, abdominais e agachamentos | No ar |
-| Split | Divide despesas em grupo e calcula quem deve a quem | Em construção |
-| tomorrow | Lista de tarefas com só duas listas: Hoje e Amanhã | Em construção |
+| [Split](https://split.fahledu.com.br) | Divide despesas em grupo e calcula quem deve a quem | No ar |
+| [tomorrow](https://tomorrow.fahledu.com.br) | Lista de tarefas com só duas listas: Hoje e Amanhã | No ar |
 | NFCalc | Calculadora do MEI: DASN-SIMEI, IRPF e limite a partir das notas, tudo no navegador | Em construção |
 | Jorge | Jogo de plataforma 2D no navegador, com 100 fases e sem cadastro | Em construção |
 
