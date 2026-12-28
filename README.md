@@ -21,15 +21,4 @@ dividir despesas, organizar o dia e fechar o ano do MEI. Todos usam a mesma cont
 
 Detalhes de cada um em [fahledu.com.br/projetos](https://fahledu.com.br/projetos/).
 
-#### Últimos writeups de CTF
 
-Anotações dos desafios que resolvi: o cenário, o caminho e o que aprendi. Flags e respostas
-ficam de fora.
-
-<!-- ctfs:start -->
-- [Agentory](https://fahledu.com.br/writeups/thm-agentory/) · TryHackMe · Segurança de agentes de IA (prompt injection indireta, revisão de acesso) · 2026-11-20
-- [Overheard at Breakfast](https://fahledu.com.br/writeups/thm-overheard-at-breakfast/) · TryHackMe · OSINT · 2026-10-20
-- [Unusual Login](https://fahledu.com.br/writeups/thm-unusual-login/) · TryHackMe · Blue Team · SOC · Cyber Threat Intelligence (CTI) · 2026-10-17
-<!-- ctfs:end -->
-
-[Todos os writeups →](https://fahledu.com.br/writeups/)
